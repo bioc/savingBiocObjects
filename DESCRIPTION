@@ -1,9 +1,10 @@
 Package: savingBiocObjects
 Title: Saving Bioconductor Objects for Sharing
-Version: 1.1.0
-Authors@R:
+Version: 1.1.1
+Authors@R: c(
     person("Michael", "Love", , "michaelisaiahlove@gmail.com", role = c("aut", "cre"),
-           comment = c(ORCID = "0000-0001-8401-0545"))
+           comment = c(ORCID = "0000-0001-8401-0545")),
+    person("NIH NHGRI", role = "fnd"))
 Description: Documentation and guidance on strategies for saving and sharing
     Bioconductor objects, covering RDS serialization, HDF5-backed storage,
     the alabaster ecosystem for cross-language interoperability, exporting
